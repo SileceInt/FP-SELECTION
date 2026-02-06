@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(175, 255, 255);
+}
+
+
+
+.arrow {
+    width: 45px;
+    position: absolute;
+    justify-content: center;
+    display: flex;
+    top: 38%;
+    left: 50.5%;
+    gap: 156px;
+    z-index: 1;
+
+
+    & img {
+        width: 30px;
+        margin-top: 2px;
+        
+
+
+    }
+    & .prev, .next {
+        border-radius: 50px;
+        border-color: black;
+        border-color: transparent;
+        background-color: rgb(255, 198, 13);
+
+       
+    } 
+
+    & .prev:hover{
+        background-color: rgb(170, 0, 255);
+    }
+    & .next:hover {
+        background-color: rgb(170, 0, 255);
+    }
+
+    & .prev {
+        
+        transform: rotate(-180deg);
+
+    }
+
+
+}
+
+.slide {
+    position: absolute;
+    top: 30%;
+    left: 45%;
+
+}
+
+.slide img {
+    width: 200px;
+
+}
